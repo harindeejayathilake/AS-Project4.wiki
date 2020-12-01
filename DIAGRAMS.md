@@ -5,3 +5,8 @@
 # **CLASS DIAGRAM**
 
 ![Class Diagram](https://github.com/harindeejayathilake/AS-Project4/blob/main/class%20Diagram.jpeg)
+
+# **SEQUENCE DIAGARMS**
+## ACTOR: ADMIN
+
+![](https://github.com/harindeejayathilake/AS-Project4/blob/main/admin%20sequence%20diagram.jpeg)
