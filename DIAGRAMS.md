@@ -10,3 +10,10 @@
 ## ACTOR: ADMIN
 
 ![](https://github.com/harindeejayathilake/AS-Project4/blob/main/admin%20sequence%20diagram.jpeg)
+
+## ACTOR: CUSTOMER
+
+![](https://github.com/harindeejayathilake/AS-Project4/blob/main/customer%20sequence%20diagram.jpeg)
+
+## ACTOR: GUEST CUSTOMER
+
