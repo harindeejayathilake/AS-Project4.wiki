@@ -19,6 +19,6 @@
 
 ![](https://github.com/harindeejayathilake/AS-Project4/blob/main/guestUser%20sequence%20diagram.jpeg)
 
-# **UCE CASE DIAGRAMS**
+# **UCE CASE DIAGRAM**
 
 ![UCD](https://github.com/harindeejayathilake/AS-Project4/blob/main/ucdimage.jpeg)
