@@ -1,6 +1,6 @@
 # **ENTITY RELATIONSHIP DIAGARM**
 
-![ERD](https://github.com/harindeejayathilake/AS-Project4/blob/main/erd.jpeg)
+https://github.com/harindeejayathilake/AS-Project4/commit/50f6adcddad9c72906607f355d37f6c6b4a7dc0c#diff-bd4e3eb7ff121dcd4593ef440c3cb24d12027c3a34bf671fe5b27bdeba0b2c8c
 
 # **CLASS DIAGRAM**
 
